@@ -18,6 +18,7 @@ I build agentic AI systems and the full-stack products around them. I ship apps 
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**Apogee**](https://github.com/Sathvik21/apogee) | Flight computer and ground station for a high-power rocket. Kalman-filtered altitude, flight state machine, and pyro deploys on an ESP32, validated by 200-flight Monte Carlo sims tuned from real sensor bench data (apogee error < 0.3 m). | C · ESP32 · Python · React |
 | [**Marketplace Car Flipper**](https://github.com/Sathvik21/car-flipper-ui) | Scrapes Facebook Marketplace, benchmarks listings against KBB, and has Claude score flip risk in a live dashboard. Found me my Eclipse GT. | Python · Playwright · Flask · Anthropic API |
 | [**BoilerNav**](https://github.com/Sathvik21/boilernav) | Campus walking directions that route through indoor tunnels to beat Purdue winters. Dijkstra indoor graph stitched onto outdoor routing. | Python · Flask · OSMnx · Leaflet |
 | [**mc_auth_but_better**](https://github.com/Sathvik21/mc_auth_but_better) | Cross-platform hotkey that generates TOTP codes from your OS credential store (Keychain / Credential Manager), no phone needed. | Bash · PowerShell · Lua · AutoHotkey |
